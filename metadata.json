@@ -1,0 +1,6 @@
+{
+  "name": "Game Start Portal",
+  "description": "A high-fidelity full-screen game start screen with custom-key controls, interactive mini-game demo, elegant animations, and Noto Sans Thai typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
